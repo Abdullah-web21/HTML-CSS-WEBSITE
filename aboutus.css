@@ -1,0 +1,713 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+body {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  background-image: url("web3 images/IMG11.png");
+  background-size: cover;
+  background-position: center;
+  margin: 10px 10px 0px 10px;
+  border-radius: 35px;
+}
+.topmain {
+  padding-bottom: 70px;
+}
+.navbarsection {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+.navbar {
+  width: 90%;
+  height: 150px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: transparent;
+}
+.navlogo img {
+  width: 80px;
+  height: 80px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+.navlinks {
+  display: flex;
+  gap: 30px;
+}
+
+.navlinks a {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+.navlinks a:hover {
+  color: #ed703f;
+}
+.register {
+  font-size: 14px;
+  background-color: #ed703f;
+  color: white;
+  border-radius: 50px;
+  font-weight: 700;
+  padding: 15px 20px 15px 20px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease-out;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.register:hover {
+  background-color: #fff;
+  color: black;
+}
+.underline {
+  width: 95%;
+  border: 1px solid #84919a;
+}
+
+.contactuspage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 20px;
+}
+.contactus p {
+  font-size: 46px;
+  line-height: 55px;
+  font-weight: 700;
+  color: #fff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.contactuspath {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  column-gap: 10px;
+}
+.source a {
+  font-size: 16px;
+  text-decoration: none;
+  color: #fff;
+  line-height: 15px;
+  font-weight: 700;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.contactusicon i {
+  font-size: 16px;
+  line-height: 24px;
+  color: #fff;
+}
+.destination {
+  font-size: 16px;
+  line-height: 15px;
+  font-weight: 700;
+  color: #fff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.contactuscontainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px;
+}
+
+.aboutuscontainer {
+  margin: 120px 20px 120px 20px;
+}
+.aboutustop {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.aboutus {
+  padding: 0 20px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.aboutuswelcome {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  column-gap: 10px;
+}
+.aboutusdot {
+  color: #ed703f;
+  font-size: 20px;
+}
+.aboutusservice {
+  color: #84919a;
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 500;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.aboutusheading {
+  display: flex;
+  flex-direction: row;
+  column-gap: 30px;
+  align-items: self-start;
+}
+.aboutustext p {
+  font-size: 46px;
+  line-height: 55px;
+  color: #203a4f;
+  font-weight: 700;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  margin-top: 20px;
+}
+.aboutusright {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  column-gap: 20px;
+}
+.aboutuscounter {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.counter {
+  font-size: 100px;
+  line-height: 120px;
+  font-weight: 700;
+  color: #ed703f;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.operator {
+  font-size: 100px;
+  line-height: 120px;
+  font-weight: 700;
+  color: #ed703f;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.aboutusrighttext {
+  display: flex;
+  flex-wrap: wrap;
+}
+.aboutusrighttext p {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 26px;
+  color: #84919a;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  margin: 0;
+}
+
+.aboutusinfo {
+  display: flex;
+  flex-direction: row;
+
+  column-gap: 40px;
+  align-items: center;
+  width: 100%;
+  margin: 10px 10px 0 10px;
+}
+
+.aboutusimg img {
+  border-radius: 25px;
+  width: 115vh;
+  height: 70vh;
+  object-fit: cover;
+}
+.aboutusdetails {
+  display: flex;
+  flex-direction: column;
+}
+
+.aboutustext {
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: #84919a;
+  margin-bottom: 10px;
+}
+.aboutuspoints {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+.point1 {
+  color: #84919a;
+  font-size: 16px;
+  line-height: 24px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  margin: 10px 0;
+}
+
+.point1 i {
+  color: #ed703f;
+  padding-right: 10px;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+.point2 {
+  color: #84919a;
+  font-size: 16px;
+  line-height: 24px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.point2 i {
+  color: #ed703f;
+  padding-right: 10px;
+  font-size: 20px;
+}
+.aboutusbutton {
+  margin-top: 30px;
+}
+.aboutusbtn {
+  font-size: 16px;
+  background-color: #ed703f;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: white;
+  border-radius: 50px;
+  font-weight: 600;
+  padding: 15px 25px 15px 25px;
+  border: none;
+  transition: 0.3s ease-out;
+  cursor: pointer;
+}
+.aboutusbtn:hover {
+  background-color: #203a4f;
+}
+
+.benefitscontainer {
+  margin: 10px;
+  background-image: url("web3 images/IMG11.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 35px;
+}
+.benefits {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 100px 30px 100px 30px;
+}
+.benefitstop {
+  display: flex;
+
+  align-items: center;
+}
+.benefitsheading {
+  padding: 10px;
+  align-items: flex-start;
+  width: 100%;
+}
+.benefitsheading p {
+  font-size: 46px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 55px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  margin-top: 15px;
+}
+.benefitdot {
+  color: #fff;
+  font-size: 20px;
+}
+.ourbenefits {
+  font-size: 15px;
+  color: #fff;
+  font-weight: 500;
+  line-height: 18px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.righttext {
+  display: flex;
+  padding-left: 80px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.righttext p {
+  font-size: 16px;
+  color: #fff;
+  line-height: 26px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  margin-top: 0;
+}
+
+.benefitunderline {
+  width: 90%;
+  border: 1px solid #84919a;
+  margin: 40px 0 80px 0;
+}
+
+.benefitbottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: repeat(3, 1fr);
+  gap: 40px;
+  padding: 10px;
+}
+.benefitcard {
+  display: flex;
+  flex-direction: row;
+
+  column-gap: 20px;
+}
+.benefiticon i {
+  font-size: 51px;
+  line-height: 51px;
+  color: #ed703f;
+}
+.benefitcardinfo {
+  display: flex;
+  flex-direction: column;
+}
+.benefitcardhead {
+  margin: 0;
+  font-size: 20px;
+  line-height: 24px;
+  color: #fff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 700;
+}
+.benefitcardtext {
+  font-size: 16px;
+  line-height: 24px;
+  color: #fff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  margin-top: 10px;
+}
+
+.workcontainer {
+  display: flex;
+  justify-content: center;
+  margin: 60px 10px 80px 10px;
+}
+.workarea {
+  display: flex;
+  width: 80%;
+  flex-direction: row;
+  column-gap: 50px;
+}
+.section1 {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+}
+.howitwork {
+  display: flex;
+  flex-direction: row;
+  column-gap: 10px;
+  align-items: center;
+}
+.workdot {
+  color: #ed703f;
+  font-size: 20px;
+}
+.howtiworktext {
+  color: #84919a;
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 500;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.workheading p {
+  font-size: 46px;
+  line-height: 55px;
+  font-weight: 600;
+  color: #203a4f;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  margin-top: 15px;
+  margin-bottom: 30px;
+}
+.workbtn {
+  font-size: 16px;
+  background-color: #ed703f;
+  color: white;
+  border-radius: 50px;
+  font-weight: 600;
+  padding: 15px 20px 15px 20px;
+  border: none;
+  transition: 0.3s ease-out;
+  cursor: pointer;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.workbtn:hover {
+  background-color: #203a4f;
+}
+
+.section2 {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+}
+.step {
+  display: flex;
+  flex-direction: row;
+  column-gap: 10px;
+  align-items: center;
+}
+.step i {
+  font-size: 26px;
+  color: #ed703f;
+}
+.steptext {
+  font-size: 20px;
+  line-height: 55px;
+  font-weight: 700;
+  color: #203a4f;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.section2info {
+  display: flex;
+  flex-direction: column;
+}
+.sec2heeading {
+  font-size: 20px;
+  line-height: 55px;
+  font-weight: 700;
+  color: #203a4f;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  margin-bottom: 0;
+}
+.sec2text {
+  font-size: 16px;
+  line-height: 26px;
+  color: #84919a;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  margin: 0;
+}
+.section2underline {
+  border: 1px solid #d9dcdf;
+  margin: 30px 0;
+}
+
+.footercontainer {
+  background-image: url("web3 images/IMG11.png");
+  margin: 10px 10px 0 10px;
+  border-radius: 35px;
+  height: 130vh;
+}
+.footersection {
+  padding: 70px 0 20px 30px;
+}
+.footertop {
+  display: flex;
+  flex-direction: row;
+  column-gap: 40vh;
+  padding: 0px 0 0 20px;
+  align-items: center;
+}
+.footerheading p {
+  color: #fff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 55px;
+}
+.footerbutton {
+  font-size: 16px;
+  background-color: #ed703f;
+  color: white;
+  border-radius: 50px;
+  font-weight: 600;
+  padding: 20px 25px 20px 25px;
+  border: none;
+  transition: 0.3s ease-out;
+  cursor: pointer;
+  margin-right: 10px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.footerbutton:hover {
+  color: #203a4f;
+  background-color: #fff;
+}
+.underline {
+  display: flex;
+
+  text-align: center;
+  margin: 30px 50px 50px 40px;
+
+  border: 1px solid #84919a;
+}
+.mainfooter {
+  display: flex;
+  flex-direction: row;
+  column-gap: 0px;
+  padding: 30px 0 0 30px;
+  column-gap: 50px;
+}
+.column1 {
+  display: flex;
+  flex-direction: column;
+  width: 50vh;
+}
+.footerlogo img {
+  width: 13vh;
+  height: auto;
+}
+.column1 p {
+  font-size: 16px;
+  line-height: 26px;
+  color: #fff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.column2 {
+  width: 40vh;
+}
+.col2heading p {
+  color: #fff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 18px;
+  margin-top: 0;
+}
+#time {
+  color: #fff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 18px;
+  margin-top: 0;
+}
+.col2links a {
+  text-decoration: none;
+  color: #fff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  line-height: 26px;
+  transition: 0.3s ease;
+}
+.col2links a:hover {
+  color: #ed703f;
+}
+.col2heading2 p {
+  font-size: 16px;
+  line-height: 26px;
+  color: #fff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.column3 {
+  width: 30vh;
+}
+
+.col3heading p {
+  color: #fff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 18px;
+  margin-top: 0;
+}
+.clo3links {
+  display: flex;
+  flex-direction: column;
+}
+.clo3links a {
+  text-decoration: none;
+  color: #fff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+  line-height: 26px;
+  margin: 5px 0 5px 0;
+  transition: 0.3s ease;
+}
+.clo3links a:hover {
+  color: #ed703f;
+}
+.column4 {
+  width: 40vh;
+}
+
+.col4links {
+  display: flex;
+  flex-direction: column;
+}
+.col4heading p {
+  color: #fff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 18px;
+  margin-top: 0;
+}
+.col4links a {
+  text-decoration: none;
+  color: #fff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+  line-height: 26px;
+  margin: 5px 0 5px 0;
+  transition: 0.3s ease;
+}
+.col4links a:hover {
+  color: #ed703f;
+}
+
+.copyright {
+  display: flex;
+  justify-content: center;
+  justify-content: center;
+  height: 20vh;
+}
+.bottomfooter {
+  display: flex;
+  align-items: center;
+  width: 90%;
+  justify-content: space-between;
+}
+.bottomtext p {
+  color: #fff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.bottomtext a {
+  text-decoration: none;
+  color: #ed703f;
+}
+.bottomicons {
+  display: flex;
+  flex-direction: row;
+  column-gap: 10px;
+}
+.bottomicons i {
+  font-size: 16px;
+  color: #fff;
+  border-radius: 50px;
+  padding: 13px;
+  border: 1px solid #fff;
+  transition: 0.3s ease;
+}
+.bottomicons i:hover {
+  color: #ed703f;
+  border: 1px solid #ed703f;
+}
+.stickybutton {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  padding: 12px 20px;
+  background-color: #ed703f;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 1000;
+}
+.stickycall i {
+  font-size: 22px;
+  padding: 10px 0 10px 0;
+}
